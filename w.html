@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image gallery</title>
+    <style>
+        .parent-container{
+            justify-items: center;
+        }
+        .grid-container{
+            display: grid;
+            grid-template-columns: repeat(3,200px);
+            grid-template-rows: repeat(2,200px);
+            gap: 10px;
+        }
+        img{
+            width: 200px;
+            height: 200px;
+            transition: transform 0.3s ease;
+            border-radius: 50px 0 50px 0;
+            opacity: 1;
+        }
+        img:hover{
+            transform: scale(0.8)
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="parent-container">
+        <h2 style="text-align: center;">Image gallery</h2>
+        <div class="grid-container">
+            <div class="child">
+                <img src="https://4kwallpapers.com/images/walls/thumbs_2t/26035.jpg" alt="">
+
+            </div>
+            <div class="child">
+                <img src="https://4kwallpapers.com/images/walls/thumbs_2t/23027.jpg" alt="">
+
+            </div>
+            <div class="child">
+                <img src="https://4kwallpapers.com/images/walls/thumbs_2t/26691.jpg" alt="">
+
+            </div>
+            <div class="child">
+                <img src="https://uhdwalls.com/wp-content/uploads/2026/07/michael-jordan-slam-dunk-legacy-wallpaper-768x432.webp" alt="">
+
+            </div>
+            <div class="child">
+                <img src="https://uhdwalls.com/wp-content/uploads/2025/10/levi-ackerman-rage-mode-aot-preview-768x432.webp" alt="">
+
+            </div>
+            <div class="child">
+                <img src="https://uhdwalls.com/wp-content/uploads/2025/10/ghost-of-tsushima-bamboo-forest-1920x1080-1-768x432.webp" alt="">
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

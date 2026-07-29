@@ -1,0 +1,22 @@
+.head4{
+    color: rebeccapurple;
+    background-color: bisque;
+    font-size: 32px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.highlight{
+    text-align: center;
+}
+div{
+    border-width: 20px;
+    border-color: rgb(228, 14, 14); */
+     border-style:;
+    /* border-style: dashed; */
+    /* border-style: solid; */
+    padding: 5px 10px;
+    margin: 15px;
+    /* border: 2px solid black; */
+}
+.Paragraph{
+    text-align: justify;
+}

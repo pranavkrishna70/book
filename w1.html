@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=divice-width, initial-scale=1.0">
+    <title>css grid area example</title>
+    <style>
+         /* .child{
+            width: 150px;height: 100px;
+        } */
+        .grid-container{
+            display: grid;
+            grid-template-columns: repeat(2,250px);
+            grid-template-rows:repeat(3,200px);
+            gap: 15px;
+        }
+        #child1{
+            /* rs/cs/re/ce */
+            grid-area: 1/1/2/3;
+        }
+        #child3{
+            grid-area: 2/2/4/3;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="child" style="background-color: red;" id="child1">1</div>
+        <div class="child" style="background-color: blue;">2</div>
+        <div class="child" style="background-color: green;" id="child3">3</div>
+        <div class="child" style="background-color: aqua;">4</div>
+        <div class="child" style="background-color: bisque;">5</div>
+
+    </div>
+</body>
+</html>

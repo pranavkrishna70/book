@@ -1,0 +1,11 @@
+h1{
+    color: blue;
+}
+.paragraph{
+    font-size: 32px !important;
+    color: chocolate !important;
+}
+#para{
+    font-size: 64px;
+    color: greenyellow;
+}

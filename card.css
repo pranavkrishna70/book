@@ -1,0 +1,29 @@
+.container{
+    text-align: center;
+}
+.cards{
+    display: inline-block;
+    width: 150px;
+    height: 300px;
+    border: 1px solid black;
+    margin-top: 150px;
+    margin-right: 20px;
+    padding: 20px;
+}
+#insta{
+    border: none;
+    background-color: rgb(234, 45, 45);
+}
+button{
+    margin-top: 25px;
+    background-color: black;
+    color: aliceblue;
+    padding: 5px 25px;
+    border-radius: 15px;
+}
+#btn{
+    background-color: rgb(246, 241, 241);
+    color: rgb(15, 13, 7);
+    font-weight: bold;
+    border: none;
+}

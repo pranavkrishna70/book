@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child{
+            background-color: purple;
+            width: 150px;
+            height: 150px;
+            margin-bottom: 15px;
+        }
+        .parent-container{
+            display: flex;
+            gap: 10px;
+        }
+        @media ( max-width:768px){
+            body{
+                background-color: yellowgreen;
+            }
+            h1{
+                font-size: 20px;
+                color: red;
+            }
+            .parent-container{
+                display: block;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Lorem ipsum dolor sit amet.</h1>
+    <div class="parent-container">
+        <div class="child"></div>
+        <div class="child"></div>
+        <div class="child"></div>
+
+    </div>
+</body>
+</html>

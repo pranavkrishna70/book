@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* @keyframes move{
+            from{
+                left: 0px;
+            }
+            to{
+                left: 300px;
+            } */
+        @keyframes resize{
+            from{
+                width: 100px;
+            }
+            to{
+                width: 200px;
+            }
+
+        }
+
+        .child{
+            position: relative;
+            /* animation-name: move; */
+            /* animation-duration: 5s; */
+            /* animation-iteration-count: 5; */
+            /* animation-delay: 1s; */
+            /* animation-iteration-count: infinite; */
+            /* animation: move 5s 1s infinite; */
+            animation: resize 3s 1s infinite;
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="child"
+    style="width: 100px;height: 100px;
+    background-color: purple;"></div>
+</body>
+</html>
